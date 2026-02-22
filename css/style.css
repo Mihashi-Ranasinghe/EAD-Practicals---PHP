@@ -1,0 +1,210 @@
+/* =========================
+   GLOBAL
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f2ede7; /* soft warm beige */
+    color: #3b2f2f; /* dark brown text */
+    padding-left: 40px;  /* extra space on sides */
+    padding-right: 40px;
+}
+
+/* Container */
+.container {
+    max-width: 1300px; /* stretch more horizontally */
+    margin: 60px auto;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background: #fff8f0;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* Heading */
+h1 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #8b5e3c;
+    font-weight: 600;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   FORMS
+========================= */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #5a4432;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #d7cfc4;
+    font-size: 14px;
+    background-color: #fff8f0;
+    transition: 0.2s ease;
+}
+
+input:focus {
+    border-color: #a16f4d;
+    outline: none;
+}
+
+/* Buttons */
+.button-group {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn-primary {
+    background: #a16f4d;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-right: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+    background: #8b5e3c;
+}
+
+.btn-secondary {
+    background: #e3d7cc;
+    color: #3b2f2f;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background: #d1c0b0;
+}
+
+/* Error Box */
+.error-box {
+    background: #fdeaea;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #f5c2c2;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: #fff8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background: #a16f4d;
+    color: white;
+}
+
+th {
+    padding: 14px;
+    text-align: left;
+    font-weight: 500;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e6d8ce;
+}
+
+tbody tr:hover {
+    background: #f7ece0;
+}
+
+.no-data {
+    text-align: center;
+    padding: 20px;
+    color: #7a6b61;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-edit {
+    background: #c08b60;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.btn-edit:hover {
+    background: #a16f4d;
+}
+
+.btn-delete {
+    background: #e74c3c;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.btn-delete:hover {
+    background: #c0392b;
+}
+
+tbody td {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
